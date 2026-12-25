@@ -7,3 +7,11 @@ An engineering lecture for mechanical engineering students, following the journe
 Duration: 2 hours 12 minutes.
 
 [Download the lecture video (MP4)](https://github.com/uwitpe/Measurement-Operator-Lecture/releases/download/r5/Measurement_Operator_R5_Cedar_Transitions.mp4) or [view the chapter timestamps](https://github.com/uwitpe/Measurement-Operator-Lecture/releases/tag/r5).
+
+## Watch with adjustable playback speed
+
+1. [Download the original R5 lecture video (MP4)](https://github.com/uwitpe/Measurement-Operator-Lecture/releases/download/r5/Measurement_Operator_R5_Cedar_Transitions.mp4).
+2. [Download the offline lecture player (HTML)](https://github.com/uwitpe/Measurement-Operator-Lecture/releases/download/r5/Play_Measurement_Operator_R5.html).
+3. Keep both files in the same folder, preserving their filenames. Open the HTML in Chrome or Edge and press Play. If needed, use **Choose video file manually** and select the original R5 MP4.
+
+The player defaults to **1.2×** speed (about 1 hour 50 minutes), preserves voice pitch, and offers adjustable playback, 1,637 selectable captions, 10 chapter jumps, and 114 section jumps. The original video is unchanged. No internet connection is needed after downloading the files. [View player code](Play_Measurement_Operator_R5.html).
